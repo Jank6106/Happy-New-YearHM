@@ -1394,6 +1394,7 @@ function init() {
 			startWishesLoop();
 		}, 500); // Delay nhỏ để đảm bảo DOM đã sẵn sàng
 	}
+	
 }
 
 function fitShellPositionInBoundsH(position) {
@@ -3193,3 +3194,4 @@ document.addEventListener('click', function() {
 }, { once: true }); // Chỉ chạy lệnh này 1 lần đầu tiên
 
 // 2. Hàm đếm ngược (Countdown)
+
